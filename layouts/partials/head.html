@@ -36,6 +36,10 @@
     {{ $css := $resources | resources.Concat "css/style.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 
+    {{ if or .Params.math (.Store.Get "hasMath") -}}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+    {{ end -}}
+
     <link rel="canonical" href="{{ .Permalink }}">
     <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 </head>

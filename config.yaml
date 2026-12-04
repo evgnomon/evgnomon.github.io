@@ -40,6 +40,13 @@ params:
 
 pygmentsUseClasses: true
 markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['$$', '$$']]
+          inline: [['$', '$']]
   highlight:
     noClasses: false
     # anchorLineNos: true
