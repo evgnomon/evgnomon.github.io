@@ -1,6 +1,6 @@
 ---
 title: "Dead Safe"
-date: 2026-12-06T12:30:00+01:00
+date: 2026-12-06T11:00:00+01:00
 draft: false
 author: "Hamed Ghasemzadeh"
 description: "The safest moment to leave a failing system will feel like the end. Waiting for safety is how people end up dead safe."
