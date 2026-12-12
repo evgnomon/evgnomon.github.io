@@ -247,6 +247,7 @@ footer#footer a {
     justify-content: center;
     color: var(--gb-fg2);
     margin: 0 0 0.5rem;
+    padding-top: 2rem;
 }
 
 .bismillah {
