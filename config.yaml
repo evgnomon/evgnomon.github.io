@@ -25,8 +25,8 @@ params:
   highlight: true
   googleSiteVerification: "G-DQ3YB70298"
   socialIcons:
-    - name: GitHub
-      url: "https://github.com/evgnomon"
+    - name: Git
+      url: "https://git.usecode.dev/usecode/usecode"
     - name: Email
       url: "mailto:hg@evgnomon.org"
     - name: RSS
