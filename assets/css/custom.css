@@ -240,3 +240,17 @@ footer#footer nav.social a {
 footer#footer a {
     color: inherit;
 }
+
+/* Bismillah calligraphy above the header; inherits the theme colour. */
+.bismillah-wrap {
+    display: flex;
+    justify-content: center;
+    color: var(--gb-fg2);
+    margin: 0 0 0.5rem;
+}
+
+.bismillah {
+    display: block;
+    height: 4.5rem;
+    width: auto;
+}
