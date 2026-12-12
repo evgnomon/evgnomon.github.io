@@ -88,7 +88,7 @@ languages:
           name: About
           url: /docs/about
           weight: 40
-        - identifier: usecode-github
+        - identifier: usecode
           name: Usecode
-          url: https://github.com/evgnomon/usecode
+          url: https://usecode.dev
           weight: 50
